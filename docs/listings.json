@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:43+00:00",
+ "updated": "2026-12-01T22:59+00:00",
  "price_max": 9000000,
  "benchmarks": {
   "Valby": {
@@ -51,9 +51,9 @@
    "months": 12
   },
   "Rødovre": {
-   "sold_m2": 44298,
-   "expected_ask_m2": 45311,
-   "n": 16,
+   "sold_m2": 44618,
+   "expected_ask_m2": 45589,
+   "n": 15,
    "months": 6
   },
   "Hvidovre": {
@@ -80,7 +80,6 @@
   ]
  },
  "picks": {
-  "2026-10-31": [],
   "2026-11-01": [],
   "2026-11-02": [
    "https://www.boligsiden.dk/adresse/humlehaven-65-2500-valby"
@@ -148,7 +147,8 @@
    "https://www.boligsiden.dk/adresse/tyboroen-alle-94-2720-vanloese",
    "https://www.boligsiden.dk/adresse/bjergmarksvej-8b-2700-broenshoej",
    "https://www.boligsiden.dk/adresse/astersvej-9-2700-broenshoej"
-  ]
+  ],
+  "2026-12-01": []
  },
  "listings": {
   "https://www.boligsiden.dk/adresse/monrads-alle-17b-2500-valby": {
@@ -160,11 +160,11 @@
    "plot_m2": 435,
    "rooms": 4,
    "owner_cost_month": 4290,
-   "days_on_market": 76,
-   "days_total": 76,
+   "days_on_market": 77,
+   "days_total": 77,
    "postcode": "2500",
    "first_seen": "2026-09-20",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "lat": 55.666252,
    "lon": 12.4996805,
    "valuation": 5319000,
@@ -172,23 +172,23 @@
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": -22,
+   "score": -52,
    "signals": {
     "m2": -0.349,
-    "valuation": 0.055,
-    "plot": -0.412,
-    "rooms": -0.157,
+    "valuation": 0.084,
+    "plot": -0.241,
+    "rooms": 0.06,
     "scarcity": 0.0
    },
    "reasons": [
-    "similar to a house you starred: Vigerslevstræde 9, 2500 Valby",
-    "asking price is 1.39× the public valuation (typical 1.47×)"
+    "asking price is 1.39× the public valuation (typical 1.52×)",
+    "4 rooms for 7,4 mio."
    ],
    "warnings": [
     "m² price 35 % above the area's level (86.035 vs. 63.760 kr./m², sales last 6 months)"
    ],
-   "base_score": -51,
-   "taste": 82
+   "base_score": -38,
+   "taste": 3
   },
   "https://www.boligsiden.dk/adresse/danshoejvej-58-2500-valby": {
    "url": "https://www.boligsiden.dk/adresse/danshoejvej-58-2500-valby",
@@ -199,11 +199,11 @@
    "plot_m2": 455,
    "rooms": 5,
    "owner_cost_month": 4606,
-   "days_on_market": 85,
-   "days_total": 85,
+   "days_on_market": 86,
+   "days_total": 86,
    "postcode": "2500",
    "first_seen": "2026-09-20",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "lat": 55.663048,
    "lon": 12.488153,
    "valuation": 4970000,
@@ -211,22 +211,22 @@
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": -15,
+   "score": -19,
    "signals": {
     "m2": -0.219,
-    "valuation": -0.141,
-    "plot": -0.455,
-    "rooms": -0.066,
+    "valuation": -0.106,
+    "plot": -0.296,
+    "rooms": 0.175,
     "scarcity": 0.0
    },
    "reasons": [
-    "similar to a house you starred: Vigerslevstræde 9, 2500 Valby"
+    "5 rooms for 8,3 mio."
    ],
    "warnings": [
     "m² price 22 % above the area's level (77.736 vs. 63.760 kr./m², sales last 6 months)"
    ],
-   "base_score": -46,
-   "taste": 88
+   "base_score": -34,
+   "taste": 63
   },
   "https://www.boligsiden.dk/adresse/aahaven-86-2500-valby": {
    "url": "https://www.boligsiden.dk/adresse/aahaven-86-2500-valby",
@@ -237,11 +237,11 @@
    "plot_m2": 719,
    "rooms": 4,
    "owner_cost_month": 4616,
-   "days_on_market": 87,
-   "days_total": 87,
+   "days_on_market": 88,
+   "days_total": 88,
    "postcode": "2500",
    "first_seen": "2026-09-20",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "lat": 55.649662,
    "lon": 12.491857,
    "valuation": 5353000,
@@ -249,23 +249,21 @@
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": 19,
+   "score": 20,
    "signals": {
     "m2": 0.113,
-    "valuation": -0.041,
-    "plot": -0.123,
-    "rooms": -0.239,
+    "valuation": -0.008,
+    "plot": 0.132,
+    "rooms": -0.043,
     "scarcity": 0.0
    },
    "reasons": [
-    "similar to a house you starred: Vigerslevstræde 9, 2500 Valby",
-    "m² price 11 % below the area's level (56.576 vs. 63.760 kr./m², sales last 6 months)"
+    "m² price 11 % below the area's level (56.576 vs. 63.760 kr./m², sales last 6 months)",
+    "large plot for the price: 719 m²"
    ],
-   "warnings": [
-    "4 rooms for 8,2 mio."
-   ],
-   "base_score": -1,
-   "taste": 89
+   "warnings": [],
+   "base_score": 15,
+   "taste": 67
   },
   "https://www.boligsiden.dk/adresse/kongshaven-44-2500-valby": {
    "url": "https://www.boligsiden.dk/adresse/kongshaven-44-2500-valby",
@@ -276,11 +274,11 @@
    "plot_m2": 725,
    "rooms": 4,
    "owner_cost_month": 4508,
-   "days_on_market": 112,
-   "days_total": 112,
+   "days_on_market": 113,
+   "days_total": 113,
    "postcode": "2500",
    "first_seen": "2026-09-20",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "lat": 55.65506,
    "lon": 12.494502,
    "valuation": 4746000,
@@ -288,22 +286,23 @@
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": -3,
+   "score": 3,
    "signals": {
     "m2": -0.063,
-    "valuation": -0.238,
-    "plot": -0.162,
-    "rooms": -0.279,
+    "valuation": -0.2,
+    "plot": 0.082,
+    "rooms": -0.093,
     "scarcity": 0.0
    },
    "reasons": [
-    "similar to a house you starred: Vigerslevstræde 9, 2500 Valby"
+    "similar to a house you starred: Vigerslevstræde 9, 2500 Valby",
+    "large plot for the price: 725 m²"
    ],
    "warnings": [
-    "asking price is 1.82× the public valuation (typical 1.47×)"
+    "asking price is 1.82× the public valuation (typical 1.52×)"
    ],
-   "base_score": -31,
-   "taste": 90
+   "base_score": -16,
+   "taste": 80
   },
   "https://www.boligsiden.dk/adresse/humlehaven-62-1--2500-valby": {
    "url": "https://www.boligsiden.dk/adresse/humlehaven-62-1--2500-valby",
@@ -314,33 +313,33 @@
    "plot_m2": 720,
    "rooms": 3,
    "owner_cost_month": 2492,
-   "days_on_market": 151,
-   "days_total": 151,
+   "days_on_market": 152,
+   "days_total": 152,
    "postcode": "2500",
    "first_seen": "2026-09-20",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "lat": 55.64758,
    "lon": 12.4952965,
    "year_built": 1950,
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": 22,
+   "score": -9,
    "signals": {
     "m2": -0.088,
-    "plot": 0.44,
-    "rooms": -0.064,
+    "plot": 0.86,
+    "rooms": 0.178,
     "scarcity": 0.0
    },
    "reasons": [
-    "similar to a house you starred: Vigerslevstræde 9, 2500 Valby",
-    "large plot for the price: 720 m²"
+    "large plot for the price: 720 m²",
+    "3 rooms for 5,0 mio."
    ],
    "warnings": [
     "m² price 9 % above the area's level (69.375 vs. 63.760 kr./m², sales last 6 months)"
    ],
-   "base_score": 6,
-   "taste": 84
+   "base_score": 13,
+   "taste": 13
   },
   "https://www.boligsiden.dk/adresse/lindehaven-28-2500-valby": {
    "url": "https://www.boligsiden.dk/adresse/lindehaven-28-2500-valby",
@@ -391,11 +390,11 @@
    "plot_m2": 725,
    "rooms": 5,
    "owner_cost_month": 4200,
-   "days_on_market": 264,
-   "days_total": 264,
+   "days_on_market": 265,
+   "days_total": 265,
    "postcode": "2500",
    "first_seen": "2026-09-20",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "lat": 55.653854,
    "lon": 12.489067,
    "valuation": 4735000,
@@ -403,23 +402,22 @@
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": 28,
+   "score": 39,
    "signals": {
     "m2": 0.182,
-    "valuation": -0.105,
-    "plot": -0.059,
-    "rooms": 0.012,
+    "valuation": -0.071,
+    "plot": 0.215,
+    "rooms": 0.273,
     "scarcity": 0.0
    },
    "reasons": [
     "similar to a house you starred: Vigerslevstræde 9, 2500 Valby",
-    "m² price 18 % below the area's level (52.168 vs. 63.760 kr./m², sales last 6 months)"
+    "m² price 18 % below the area's level (52.168 vs. 63.760 kr./m², sales last 6 months)",
+    "large plot for the price: 725 m²"
    ],
-   "warnings": [
-    "asking price is 1.63× the public valuation (typical 1.47×)"
-   ],
-   "base_score": 11,
-   "taste": 90,
+   "warnings": [],
+   "base_score": 30,
+   "taste": 83,
    "pick_type": "earlier"
   },
   "https://www.boligsiden.dk/adresse/vigerslevstraede-9-2500-valby": {
@@ -553,7 +551,7 @@
    "valuation": 5573000,
    "year_built": 1933,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Vanløse",
    "score": -9,
    "signals": {
@@ -593,7 +591,7 @@
    "valuation": 5236000,
    "year_built": 1930,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Vanløse",
    "score": 41,
    "signals": {
@@ -672,7 +670,7 @@
    "valuation": 4449000,
    "year_built": 1919,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Vanløse",
    "score": -3,
    "signals": {
@@ -711,7 +709,7 @@
    "valuation": 8437000,
    "year_built": 1965,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Vanløse",
    "score": 10,
    "signals": {
@@ -808,46 +806,6 @@
    "base_score": -50,
    "taste": 97
   },
-  "https://www.boligsiden.dk/adresse/faksingevej-11b-2700-broenshoej": {
-   "url": "https://www.boligsiden.dk/adresse/faksingevej-11b-2700-broenshoej",
-   "address": "Faksingevej 11B, 2700 Brønshøj",
-   "price": 5995000,
-   "m2_price": 69709,
-   "living_m2": 86,
-   "plot_m2": 731,
-   "rooms": 3,
-   "owner_cost_month": 3699,
-   "days_on_market": 14,
-   "days_total": 14,
-   "postcode": "2700",
-   "first_seen": "2026-09-20",
-   "last_seen": "2026-10-01",
-   "lat": 55.699783,
-   "lon": 12.474214,
-   "valuation": 4035000,
-   "year_built": 1975,
-   "detail_checked": true,
-   "active": false,
-   "area": "Brønshøj",
-   "score": -11,
-   "signals": {
-    "m2": -0.281,
-    "valuation": -0.032,
-    "plot": 0.191,
-    "rooms": -0.212,
-    "scarcity": -1.667
-   },
-   "reasons": [
-    "similar to a house you starred: Bakkekammen 38, 2700 Brønshøj",
-    "large plot for the price: 731 m²"
-   ],
-   "warnings": [
-    "m² price 28 % above the area's level (69.709 vs. 54.419 kr./m², sales last 6 months)"
-   ],
-   "pick_type": "new",
-   "base_score": -43,
-   "taste": 93
-  },
   "https://www.boligsiden.dk/adresse/degnemose-alle-30-2700-broenshoej": {
    "url": "https://www.boligsiden.dk/adresse/degnemose-alle-30-2700-broenshoej",
    "address": "Degnemose Allé 30, 2700 Brønshøj",
@@ -906,7 +864,7 @@
    "valuation": 5193000,
    "year_built": 1963,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Brønshøj",
    "score": 6,
    "signals": {
@@ -945,7 +903,7 @@
    "valuation": 7159000,
    "year_built": 1958,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Brønshøj",
    "score": 11,
    "signals": {
@@ -985,7 +943,7 @@
    "valuation": 2593000,
    "year_built": 1938,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Brønshøj",
    "score": -16,
    "signals": {
@@ -1061,7 +1019,7 @@
    "valuation": 5936000,
    "year_built": 1929,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Brønshøj",
    "score": 4,
    "signals": {
@@ -1100,7 +1058,7 @@
    "valuation": 5896000,
    "year_built": 1910,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Brønshøj",
    "score": 9,
    "signals": {
@@ -1140,7 +1098,7 @@
    "valuation": 4836000,
    "year_built": 1974,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Brønshøj",
    "score": 39,
    "signals": {
@@ -1215,7 +1173,7 @@
    "valuation": 3093000,
    "year_built": 1956,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Brønshøj",
    "score": 37,
    "signals": {
@@ -1449,7 +1407,7 @@
    "valuation": 4141000,
    "year_built": 1977,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Brønshøj",
    "score": 35,
    "signals": {
@@ -1682,7 +1640,7 @@
    "valuation": 4735000,
    "year_built": 1933,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Brønshøj",
    "score": -6,
    "signals": {
@@ -1720,7 +1678,7 @@
    "valuation": 5601000,
    "year_built": 1946,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Brønshøj",
    "score": -20,
    "signals": {
@@ -1758,7 +1716,7 @@
    "valuation": 3932000,
    "year_built": 1929,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Brønshøj",
    "score": 41,
    "signals": {
@@ -1836,7 +1794,7 @@
    "valuation": 5547000,
    "year_built": 1929,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Emdrup",
    "score": -34,
    "signals": {
@@ -1874,7 +1832,7 @@
    "valuation": 9450000,
    "year_built": 1934,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": 23,
    "signals": {
@@ -1912,7 +1870,7 @@
    "lon": 12.453558,
    "year_built": 1927,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": 39,
    "signals": {
@@ -1989,7 +1947,7 @@
    "valuation": 6075000,
    "year_built": 1949,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": -12,
    "signals": {
@@ -2027,7 +1985,7 @@
    "valuation": 4516000,
    "year_built": 1959,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": -6,
    "signals": {
@@ -2218,7 +2176,7 @@
    "valuation": 5209000,
    "year_built": 1987,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": 4,
    "signals": {
@@ -2370,7 +2328,7 @@
    "valuation": 7430000,
    "year_built": 2020,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": -27,
    "signals": {
@@ -2485,7 +2443,7 @@
    "valuation": 4438000,
    "year_built": 1958,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": -1,
    "signals": {
@@ -2523,7 +2481,7 @@
    "valuation": 6521000,
    "year_built": 1964,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": 26,
    "signals": {
@@ -2561,7 +2519,7 @@
    "valuation": 5662000,
    "year_built": 1955,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": 48,
    "signals": {
@@ -2676,7 +2634,7 @@
    "valuation": 6017000,
    "year_built": 1953,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Dyssegård",
    "score": -2,
    "signals": {
@@ -2716,7 +2674,7 @@
    "valuation": 6716000,
    "year_built": 1933,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Dyssegård",
    "score": -5,
    "signals": {
@@ -2793,7 +2751,7 @@
    "lon": 12.523514,
    "year_built": 1921,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Dyssegård",
    "score": 9,
    "signals": {
@@ -3009,7 +2967,7 @@
    "valuation": 4551000,
    "year_built": 1931,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Vangede",
    "score": -25,
    "signals": {
@@ -3205,7 +3163,7 @@
    "valuation": 3378000,
    "year_built": 1947,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -22,
    "signals": {
@@ -3242,7 +3200,7 @@
    "valuation": 4058000,
    "year_built": 1939,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -30,
    "signals": {
@@ -3278,7 +3236,7 @@
    "valuation": 4370000,
    "year_built": 1960,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -33,
    "signals": {
@@ -3314,7 +3272,7 @@
    "valuation": 4472000,
    "year_built": 1934,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -34,
    "signals": {
@@ -3350,7 +3308,7 @@
    "valuation": 8090000,
    "year_built": 1938,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -32,
    "signals": {
@@ -3389,7 +3347,7 @@
    "valuation": 5895000,
    "year_built": 1936,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": 38,
    "signals": {
@@ -3428,7 +3386,7 @@
    "valuation": 4158000,
    "year_built": 1951,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -60,
    "signals": {
@@ -3464,7 +3422,7 @@
    "valuation": 3490000,
    "year_built": 1958,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -24,
    "signals": {
@@ -3539,7 +3497,7 @@
    "valuation": 4140000,
    "year_built": 1937,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -34,
    "signals": {
@@ -3613,7 +3571,7 @@
    "valuation": 5404000,
    "year_built": 1935,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": 2,
    "signals": {
@@ -3649,7 +3607,7 @@
    "valuation": 3413000,
    "year_built": 1964,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -58,
    "signals": {
@@ -3727,7 +3685,7 @@
    "valuation": 3130000,
    "year_built": 1949,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": 0,
    "signals": {
@@ -3763,7 +3721,7 @@
    "lon": 12.443144,
    "year_built": 1950,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": 10,
    "signals": {
@@ -3914,7 +3872,7 @@
    "valuation": 4468000,
    "year_built": 1974,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -40,
    "signals": {
@@ -3952,7 +3910,7 @@
    "valuation": 4426000,
    "year_built": 1966,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -4,
    "signals": {
@@ -3990,7 +3948,7 @@
    "lon": 12.459715,
    "year_built": 1935,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -42,
    "signals": {
@@ -4024,7 +3982,7 @@
    "lon": 12.440511,
    "year_built": 2008,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": 2,
    "signals": {
@@ -4060,7 +4018,7 @@
    "valuation": 3322000,
    "year_built": 2022,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -68,
    "signals": {
@@ -4096,7 +4054,7 @@
    "valuation": 2983000,
    "year_built": 1939,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -47,
    "signals": {
@@ -4134,7 +4092,7 @@
    "valuation": 3517000,
    "year_built": 1961,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -18,
    "signals": {
@@ -4170,7 +4128,7 @@
    "valuation": 4128000,
    "year_built": 1938,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -37,
    "signals": {
@@ -4206,7 +4164,7 @@
    "valuation": 3005000,
    "year_built": 1967,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -10,
    "signals": {
@@ -4246,7 +4204,7 @@
    "valuation": 3605000,
    "year_built": 1978,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -4,
    "signals": {
@@ -4284,7 +4242,7 @@
    "valuation": 3012000,
    "year_built": 1974,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -28,
    "signals": {
@@ -4323,7 +4281,7 @@
    "valuation": 4557000,
    "year_built": 1953,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -32,
    "signals": {
@@ -4359,7 +4317,7 @@
    "valuation": 6548000,
    "year_built": 1937,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -19,
    "signals": {
@@ -4377,46 +4335,6 @@
    ],
    "base_score": -36,
    "taste": 66
-  },
-  "https://www.boligsiden.dk/adresse/torbistvej-17-2610-roedovre": {
-   "url": "https://www.boligsiden.dk/adresse/torbistvej-17-2610-roedovre",
-   "address": "Torbistvej 17, 2610 Rødovre",
-   "price": 5995000,
-   "m2_price": 40507,
-   "living_m2": 117,
-   "plot_m2": 840,
-   "rooms": 4,
-   "owner_cost_month": 3721,
-   "days_on_market": 105,
-   "days_total": 105,
-   "postcode": "2610",
-   "first_seen": "2026-09-20",
-   "last_seen": "2026-10-01",
-   "lat": 55.703514,
-   "lon": 12.449584,
-   "valuation": 3605000,
-   "year_built": 1953,
-   "detail_checked": true,
-   "active": false,
-   "area": "Rødovre",
-   "score": 6,
-   "signals": {
-    "m2": 0.168,
-    "valuation": -0.155,
-    "plot": 0.369,
-    "rooms": 0.05,
-    "scarcity": -6.0
-   },
-   "reasons": [
-    "m² price 17 % below the area's level (40.507 vs. 48.664 kr./m², sales last 6 months)",
-    "large plot for the price: 840 m²",
-    "4 rooms for 6,0 mio."
-   ],
-   "warnings": [
-    "asking price is 1.66× the public valuation (typical 1.44×)"
-   ],
-   "base_score": 9,
-   "taste": 48
   },
   "https://www.boligsiden.dk/adresse/engbovej-75-2610-roedovre": {
    "url": "https://www.boligsiden.dk/adresse/engbovej-75-2610-roedovre",
@@ -4475,7 +4393,7 @@
    "valuation": 4427000,
    "year_built": 1961,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -32,
    "signals": {
@@ -4589,7 +4507,7 @@
    "valuation": 5507000,
    "year_built": 1930,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -8,
    "signals": {
@@ -4627,7 +4545,7 @@
    "valuation": 3632000,
    "year_built": 1956,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -25,
    "signals": {
@@ -4665,7 +4583,7 @@
    "valuation": 6094000,
    "year_built": 1941,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": 27,
    "signals": {
@@ -4780,7 +4698,7 @@
    "valuation": 3701000,
    "year_built": 1945,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": 26,
    "signals": {
@@ -4818,7 +4736,7 @@
    "valuation": 4167000,
    "year_built": 1955,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -7,
    "signals": {
@@ -4856,7 +4774,7 @@
    "valuation": 3947000,
    "year_built": 1957,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": 9,
    "signals": {
@@ -4893,7 +4811,7 @@
    "valuation": 4708000,
    "year_built": 1970,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": 18,
    "signals": {
@@ -4967,7 +4885,7 @@
    "valuation": 3411000,
    "year_built": 1949,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -17,
    "signals": {
@@ -5002,7 +4920,7 @@
    "postcode": "2610",
    "first_seen": "2026-09-20",
    "last_seen": "2026-11-30",
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": 23,
    "signals": {
@@ -5122,7 +5040,7 @@
    "valuation": 5328000,
    "year_built": 1935,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -10,
    "signals": {
@@ -5159,7 +5077,7 @@
    "lon": 12.463936,
    "year_built": 1930,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -42,
    "signals": {
@@ -5269,7 +5187,7 @@
    "valuation": 4391000,
    "year_built": 1934,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -21,
    "signals": {
@@ -5306,7 +5224,7 @@
    "valuation": 3833000,
    "year_built": 1957,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -1,
    "signals": {
@@ -5344,7 +5262,7 @@
    "valuation": 5266000,
    "year_built": 1932,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -5,
    "signals": {
@@ -5421,7 +5339,7 @@
    "valuation": 5857000,
    "year_built": 1955,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -17,
    "signals": {
@@ -5457,7 +5375,7 @@
    "valuation": 5759000,
    "year_built": 1962,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 27,
    "signals": {
@@ -5495,7 +5413,7 @@
    "valuation": 4781000,
    "year_built": 1963,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 3,
    "signals": {
@@ -5533,7 +5451,7 @@
    "valuation": 5743000,
    "year_built": 1940,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -3,
    "signals": {
@@ -5610,7 +5528,7 @@
    "valuation": 3684000,
    "year_built": 1964,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 6,
    "signals": {
@@ -5648,7 +5566,7 @@
    "valuation": 3415000,
    "year_built": 1890,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -43,
    "signals": {
@@ -5686,7 +5604,7 @@
    "valuation": 4137000,
    "year_built": 1957,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -33,
    "signals": {
@@ -5724,7 +5642,7 @@
    "valuation": 3752000,
    "year_built": 1960,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 22,
    "signals": {
@@ -5954,7 +5872,7 @@
    "valuation": 4673000,
    "year_built": 1959,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 30,
    "signals": {
@@ -6068,7 +5986,7 @@
    "valuation": 5671000,
    "year_built": 1959,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 37,
    "signals": {
@@ -6107,7 +6025,7 @@
    "valuation": 4714000,
    "year_built": 1931,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 40,
    "signals": {
@@ -6146,7 +6064,7 @@
    "valuation": 3327000,
    "year_built": 1962,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 8,
    "signals": {
@@ -6184,7 +6102,7 @@
    "valuation": 6533000,
    "year_built": 1932,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 6,
    "signals": {
@@ -6261,7 +6179,7 @@
    "valuation": 3549000,
    "year_built": 1963,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -52,
    "signals": {
@@ -6335,7 +6253,7 @@
    "valuation": 5845000,
    "year_built": 1998,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 1,
    "signals": {
@@ -6375,7 +6293,7 @@
    "valuation": 4688000,
    "year_built": 1969,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -13,
    "signals": {
@@ -6415,7 +6333,7 @@
    "valuation": 3430000,
    "year_built": 1953,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -15,
    "signals": {
@@ -6492,7 +6410,7 @@
    "valuation": 3801000,
    "year_built": 1959,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 20,
    "signals": {
@@ -6568,7 +6486,7 @@
    "valuation": 3142000,
    "year_built": 1964,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -4,
    "signals": {
@@ -6681,7 +6599,7 @@
    "valuation": 6316000,
    "year_built": 1941,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 12,
    "signals": {
@@ -6719,7 +6637,7 @@
    "valuation": 4170000,
    "year_built": 1981,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 33,
    "signals": {
@@ -6795,7 +6713,7 @@
    "valuation": 5534000,
    "year_built": 1932,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 35,
    "signals": {
@@ -6831,7 +6749,7 @@
    "lat": 55.656914,
    "lon": 12.456687,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 6,
    "signals": {
@@ -6869,7 +6787,7 @@
    "valuation": 4795000,
    "year_built": 1977,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -14,
    "signals": {
@@ -7025,7 +6943,7 @@
    "valuation": 4387000,
    "year_built": 1964,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 12,
    "signals": {
@@ -7064,7 +6982,7 @@
    "valuation": 4570000,
    "year_built": 1925,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 19,
    "signals": {
@@ -7103,7 +7021,7 @@
    "valuation": 3348000,
    "year_built": 1954,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": -37,
    "signals": {
@@ -7181,7 +7099,7 @@
    "valuation": 3800000,
    "year_built": 1959,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -11,
    "signals": {
@@ -7221,7 +7139,7 @@
    "valuation": 3891000,
    "year_built": 1971,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 11,
    "signals": {
@@ -7260,7 +7178,7 @@
    "valuation": 5316000,
    "year_built": 1940,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -34,
    "signals": {
@@ -7335,7 +7253,7 @@
    "lon": 12.488429,
    "year_built": 1939,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -8,
    "signals": {
@@ -7373,7 +7291,7 @@
    "valuation": 22837000,
    "year_built": 1929,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": 25,
    "signals": {
@@ -7412,7 +7330,7 @@
    "valuation": 7878000,
    "year_built": 2002,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -27,
    "signals": {
@@ -7531,7 +7449,7 @@
    "valuation": 4802000,
    "year_built": 1970,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 22,
    "signals": {
@@ -7609,7 +7527,7 @@
    "valuation": 3369000,
    "year_built": 1934,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -74,
    "signals": {
@@ -7646,7 +7564,7 @@
    "valuation": 6925000,
    "year_built": 1999,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Brønshøj",
    "score": 24,
    "signals": {
@@ -7764,7 +7682,7 @@
    "valuation": 6212000,
    "year_built": 1971,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": 15,
    "signals": {
@@ -7882,7 +7800,7 @@
    "valuation": 5940000,
    "year_built": 1910,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": 9,
    "signals": {
@@ -7999,7 +7917,7 @@
    "valuation": 6417000,
    "year_built": 1971,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Vangede",
    "score": -19,
    "signals": {
@@ -8039,7 +7957,7 @@
    "valuation": 5233000,
    "year_built": 1937,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": 12,
    "signals": {
@@ -8078,7 +7996,7 @@
    "valuation": 6858000,
    "year_built": 1940,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -14,
    "signals": {
@@ -8117,7 +8035,7 @@
    "valuation": 4076000,
    "year_built": 1993,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Brønshøj",
    "score": -8,
    "signals": {
@@ -8195,7 +8113,7 @@
    "valuation": 5685000,
    "year_built": 1984,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Vangede",
    "score": 23,
    "signals": {
@@ -8274,7 +8192,7 @@
    "valuation": 6179000,
    "year_built": 1967,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 5,
    "signals": {
@@ -8355,7 +8273,7 @@
    "valuation": 4443000,
    "year_built": 1962,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -6,
    "signals": {
@@ -8394,7 +8312,7 @@
    "valuation": 7406000,
    "year_built": 2011,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -5,
    "signals": {
@@ -8432,7 +8350,7 @@
    "valuation": 6002000,
    "year_built": 1939,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -32,
    "signals": {
@@ -8471,7 +8389,7 @@
    "valuation": 5514000,
    "year_built": 1938,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Vanløse",
    "score": 6,
    "signals": {
@@ -8512,7 +8430,7 @@
    "valuation": 5237000,
    "year_built": 1929,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Brønshøj",
    "score": 43,
    "signals": {
@@ -8551,7 +8469,7 @@
    "valuation": 5699000,
    "year_built": 1930,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Brønshøj",
    "score": 22,
    "signals": {
@@ -8632,7 +8550,7 @@
    "valuation": 5220000,
    "year_built": 1936,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -23,
    "signals": {
@@ -8712,7 +8630,7 @@
    "valuation": 4660000,
    "year_built": 1939,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -25,
    "signals": {
@@ -8749,7 +8667,7 @@
    "valuation": 16664000,
    "year_built": 1965,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Vanløse",
    "score": 34,
    "signals": {
@@ -8869,7 +8787,7 @@
    "valuation": 5271000,
    "year_built": 1963,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": 0,
    "signals": {
@@ -8907,7 +8825,7 @@
    "valuation": 3965000,
    "year_built": 1906,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": 13,
    "signals": {
@@ -8947,7 +8865,7 @@
    "lon": 12.453627,
    "year_built": 1932,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": 40,
    "signals": {
@@ -9014,11 +8932,11 @@
    "plot_m2": 593,
    "rooms": 4,
    "owner_cost_month": 4739,
-   "days_on_market": 49,
-   "days_total": 49,
+   "days_on_market": 50,
+   "days_total": 50,
    "postcode": "2500",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "lat": 55.658173,
    "lon": 12.482105,
    "valuation": 5727000,
@@ -9026,22 +8944,20 @@
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": -2,
+   "score": 0,
    "signals": {
     "m2": -0.07,
-    "valuation": -0.032,
-    "plot": -0.318,
-    "rooms": -0.283,
+    "valuation": 0.0,
+    "plot": -0.12,
+    "rooms": -0.098,
     "scarcity": 0.0
    },
-   "reasons": [
-    "similar to a house you starred: Vigerslevstræde 9, 2500 Valby"
-   ],
+   "reasons": [],
    "warnings": [
-    "small plot for the price: 593 m²"
+    "m² price 7 % above the area's level (68.223 vs. 63.760 kr./m², sales last 6 months)"
    ],
-   "base_score": -28,
-   "taste": 89,
+   "base_score": -14,
+   "taste": 70,
    "pick_type": "new"
   },
   "https://www.boligsiden.dk/adresse/krogebjerg-1-2720-vanloese": {
@@ -9104,7 +9020,7 @@
    "valuation": 4317000,
    "year_built": 1963,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -20,
    "signals": {
@@ -9144,7 +9060,7 @@
    "valuation": 4674000,
    "year_built": 1936,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 29,
    "signals": {
@@ -9222,7 +9138,7 @@
    "valuation": 4250000,
    "year_built": 1934,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": -8,
    "signals": {
@@ -9262,7 +9178,7 @@
    "valuation": 4861000,
    "year_built": 1939,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": 5,
    "signals": {
@@ -9340,7 +9256,7 @@
    "valuation": 3365000,
    "year_built": 1961,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 4,
    "signals": {
@@ -9379,7 +9295,7 @@
    "valuation": 4101000,
    "year_built": 1958,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 12,
    "signals": {
@@ -9418,7 +9334,7 @@
    "valuation": 5230000,
    "year_built": 1961,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 7,
    "signals": {
@@ -9457,7 +9373,7 @@
    "valuation": 6211000,
    "year_built": 1939,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": -4,
    "signals": {
@@ -9597,7 +9513,7 @@
    "valuation": 4361000,
    "year_built": 1973,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": -20,
    "signals": {
@@ -9636,7 +9552,7 @@
    "valuation": 5919000,
    "year_built": 1954,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Vangede",
    "score": -23,
    "signals": {
@@ -9714,7 +9630,7 @@
    "valuation": 6812000,
    "year_built": 1947,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Valby",
    "score": 9,
    "signals": {
@@ -9745,34 +9661,33 @@
    "plot_m2": 630,
    "rooms": 4,
    "owner_cost_month": 3772,
-   "days_on_market": 209,
-   "days_total": 209,
+   "days_on_market": 210,
+   "days_total": 210,
    "postcode": "2500",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "lat": 55.659985,
    "lon": 12.487026,
    "valuation": 9818000,
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": -1,
+   "score": 0,
    "signals": {
     "m2": -0.348,
-    "valuation": 0.447,
-    "plot": -0.213,
-    "rooms": -0.22,
+    "valuation": 0.464,
+    "plot": 0.017,
+    "rooms": -0.019,
     "scarcity": 0.0
    },
    "reasons": [
-    "similar to a house you starred: Vigerslevstræde 9, 2500 Valby",
-    "asking price is 0.81× the public valuation (typical 1.47×)"
+    "asking price is 0.81× the public valuation (typical 1.52×)"
    ],
    "warnings": [
     "m² price 35 % above the area's level (85.968 vs. 63.760 kr./m², sales last 6 months)"
    ],
-   "base_score": -28,
-   "taste": 90,
+   "base_score": -15,
+   "taste": 73,
    "pick_type": "earlier"
   },
   "https://www.boligsiden.dk/adresse/sandhoejen-1-2720-vanloese": {
@@ -9794,7 +9709,7 @@
    "valuation": 6190000,
    "year_built": 1987,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Vanløse",
    "score": 25,
    "signals": {
@@ -9835,7 +9750,7 @@
    "valuation": 3693000,
    "year_built": 1940,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": -13,
    "signals": {
@@ -9949,7 +9864,7 @@
    "valuation": 3816000,
    "year_built": 1954,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 28,
    "signals": {
@@ -9988,7 +9903,7 @@
    "valuation": 6297000,
    "year_built": 1976,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 17,
    "signals": {
@@ -10017,11 +9932,11 @@
    "plot_m2": 452,
    "rooms": 4,
    "owner_cost_month": 5037,
-   "days_on_market": 38,
-   "days_total": 38,
+   "days_on_market": 39,
+   "days_total": 39,
    "postcode": "2500",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "lat": 55.661217,
    "lon": 12.491179,
    "valuation": 5930000,
@@ -10029,23 +9944,22 @@
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": -3,
+   "score": -15,
    "signals": {
     "m2": -0.074,
-    "valuation": 0.026,
-    "plot": -0.469,
-    "rooms": -0.266,
+    "valuation": 0.056,
+    "plot": -0.314,
+    "rooms": -0.077,
     "scarcity": 0.0
    },
    "reasons": [
-    "similar to a house you starred: Vigerslevstræde 9, 2500 Valby",
-    "asking price is 1.43× the public valuation (typical 1.47×)"
+    "asking price is 1.43× the public valuation (typical 1.52×)"
    ],
    "warnings": [
     "small plot for the price: 452 m²"
    ],
-   "base_score": -28,
-   "taste": 85,
+   "base_score": -18,
+   "taste": 47,
    "pick_type": "new"
   },
   "https://www.boligsiden.dk/adresse/soendervigvej-48-2720-vanloese": {
@@ -10067,7 +9981,7 @@
    "valuation": 4700000,
    "year_built": 1955,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Vanløse",
    "score": 18,
    "signals": {
@@ -10105,7 +10019,7 @@
    "lon": 12.486427,
    "valuation": 12515000,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Brønshøj",
    "score": 42,
    "signals": {
@@ -10144,7 +10058,7 @@
    "valuation": 5227000,
    "year_built": 1930,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": 30,
    "signals": {
@@ -10183,7 +10097,7 @@
    "valuation": 3805000,
    "year_built": 1953,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -50,
    "signals": {
@@ -10220,7 +10134,7 @@
    "valuation": 4886000,
    "year_built": 1970,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Dyssegård",
    "score": -37,
    "signals": {
@@ -10259,7 +10173,7 @@
    "valuation": 5418000,
    "year_built": 1968,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 16,
    "signals": {
@@ -10288,11 +10202,11 @@
    "plot_m2": 315,
    "rooms": 4,
    "owner_cost_month": 5035,
-   "days_on_market": 35,
-   "days_total": 35,
+   "days_on_market": 36,
+   "days_total": 36,
    "postcode": "2500",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "lat": 55.65314,
    "lon": 12.52064,
    "valuation": 5807000,
@@ -10300,22 +10214,20 @@
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": -27,
+   "score": -46,
    "signals": {
     "m2": -0.343,
-    "valuation": -0.041,
-    "plot": -0.646,
-    "rooms": -0.299,
+    "valuation": -0.009,
+    "plot": -0.543,
+    "rooms": -0.118,
     "scarcity": 0.0
    },
-   "reasons": [
-    "similar to a house you starred: Vigerslevstræde 9, 2500 Valby"
-   ],
+   "reasons": [],
    "warnings": [
     "m² price 34 % above the area's level (85.611 vs. 63.760 kr./m², sales last 6 months)"
    ],
-   "base_score": -59,
-   "taste": 85,
+   "base_score": -53,
+   "taste": 37,
    "pick_type": "new"
   },
   "https://www.boligsiden.dk/adresse/flinterupvej-18-2720-vanloese": {
@@ -10337,7 +10249,7 @@
    "valuation": 6112000,
    "year_built": 1962,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Vanløse",
    "score": -8,
    "signals": {
@@ -10377,7 +10289,7 @@
    "valuation": 5316000,
    "year_built": 1924,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -31,
    "signals": {
@@ -10416,7 +10328,7 @@
    "valuation": 6453000,
    "year_built": 1934,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 3,
    "signals": {
@@ -10454,7 +10366,7 @@
    "valuation": 6262000,
    "year_built": 1953,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -28,
    "signals": {
@@ -10493,7 +10405,7 @@
    "valuation": 4938000,
    "year_built": 1939,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 32,
    "signals": {
@@ -10531,7 +10443,7 @@
    "lon": 12.463894,
    "year_built": 1967,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": 2,
    "signals": {
@@ -10648,7 +10560,7 @@
    "valuation": 5594000,
    "year_built": 1918,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Brønshøj",
    "score": -10,
    "signals": {
@@ -10727,7 +10639,7 @@
    "valuation": 3473000,
    "year_built": 1955,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -48,
    "signals": {
@@ -10766,7 +10678,7 @@
    "valuation": 4423000,
    "year_built": 1950,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -34,
    "signals": {
@@ -10805,7 +10717,7 @@
    "valuation": 5996000,
    "year_built": 1969,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Emdrup",
    "score": -55,
    "signals": {
@@ -10844,7 +10756,7 @@
    "valuation": 4638000,
    "year_built": 1960,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -26,
    "signals": {
@@ -10911,11 +10823,11 @@
    "plot_m2": 591,
    "rooms": 4,
    "owner_cost_month": 4816,
-   "days_on_market": 28,
-   "days_total": 28,
+   "days_on_market": 29,
+   "days_total": 29,
    "postcode": "2500",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "lat": 55.66207,
    "lon": 12.487695,
    "valuation": 6255000,
@@ -10923,22 +10835,22 @@
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": 1,
+   "score": 11,
    "signals": {
     "m2": -0.12,
-    "valuation": 0.077,
-    "plot": -0.305,
-    "rooms": -0.266,
+    "valuation": 0.105,
+    "plot": -0.102,
+    "rooms": -0.077,
     "scarcity": 0.0
    },
    "reasons": [
     "similar to a house you starred: Vigerslevstræde 9, 2500 Valby",
-    "asking price is 1.36× the public valuation (typical 1.47×)"
+    "asking price is 1.36× the public valuation (typical 1.52×)"
    ],
    "warnings": [
     "m² price 12 % above the area's level (71.387 vs. 63.760 kr./m², sales last 6 months)"
    ],
-   "base_score": -26,
+   "base_score": -12,
    "taste": 90,
    "pick_type": "new"
   },
@@ -10961,7 +10873,7 @@
    "valuation": 5225000,
    "year_built": 1938,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": -4,
    "signals": {
@@ -11002,7 +10914,7 @@
    "valuation": 4592000,
    "year_built": 1940,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": 24,
    "signals": {
@@ -11117,7 +11029,7 @@
    "valuation": 5218000,
    "year_built": 1948,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Brønshøj",
    "score": 33,
    "signals": {
@@ -11153,7 +11065,7 @@
    "postcode": "2860",
    "first_seen": "2026-11-06",
    "last_seen": "2026-11-30",
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": -9,
    "signals": {
@@ -11198,7 +11110,7 @@
    "valuation": 7782000,
    "year_built": 1947,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 16,
    "signals": {
@@ -11237,7 +11149,7 @@
    "valuation": 6058000,
    "year_built": 1928,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -5,
    "signals": {
@@ -11276,7 +11188,7 @@
    "valuation": 6110000,
    "year_built": 1927,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -18,
    "signals": {
@@ -11315,7 +11227,7 @@
    "valuation": 3410000,
    "year_built": 1962,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": 16,
    "signals": {
@@ -11344,11 +11256,11 @@
    "plot_m2": 697,
    "rooms": 5,
    "owner_cost_month": 5203,
-   "days_on_market": 126,
-   "days_total": 345,
+   "days_on_market": 127,
+   "days_total": 346,
    "postcode": "2500",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "lat": 55.649704,
    "lon": 12.497325,
    "valuation": 7222000,
@@ -11356,24 +11268,22 @@
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": 39,
+   "score": 25,
    "signals": {
     "m2": 0.335,
-    "valuation": 0.153,
-    "plot": -0.226,
-    "rooms": -0.133,
+    "valuation": 0.18,
+    "plot": 0.0,
+    "rooms": 0.09,
     "scarcity": 0.0
    },
    "reasons": [
-    "similar to a house you starred: Vigerslevstræde 9, 2500 Valby",
     "m² price 34 % below the area's level (42.379 vs. 63.760 kr./m², sales last 6 months)",
-    "asking price is 1.25× the public valuation (typical 1.47×)"
+    "asking price is 1.25× the public valuation (typical 1.52×)",
+    "5 rooms for 9,0 mio."
    ],
-   "warnings": [
-    "small plot for the price: 697 m²"
-   ],
-   "base_score": 29,
-   "taste": 85,
+   "warnings": [],
+   "base_score": 45,
+   "taste": 33,
    "pick_type": "earlier"
   },
   "https://www.boligsiden.dk/adresse/hoeeghsmindevej-63c-2820-gentofte": {
@@ -11395,7 +11305,7 @@
    "valuation": 5330000,
    "year_built": 1891,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": null
   },
   "https://www.boligsiden.dk/adresse/strandholms-alle-50-2650-hvidovre": {
@@ -11417,7 +11327,7 @@
    "valuation": 5660000,
    "year_built": 1956,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -14,
    "signals": {
@@ -11495,7 +11405,7 @@
    "valuation": 3050000,
    "year_built": 1939,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": 0,
    "signals": {
@@ -11536,7 +11446,7 @@
    "valuation": 3565000,
    "year_built": 1938,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -55,
    "signals": {
@@ -11575,7 +11485,7 @@
    "valuation": 4701000,
    "year_built": 1955,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -7,
    "signals": {
@@ -11601,29 +11511,28 @@
    "m2_price": 58081,
    "living_m2": 86,
    "rooms": 4,
-   "owner_cost_month": 3284,
-   "days_on_market": 18,
-   "days_total": 18,
+   "owner_cost_month": 3285,
+   "days_on_market": 19,
+   "days_total": 19,
    "postcode": "2500",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": 35,
+   "score": 12,
    "signals": {
     "m2": 0.089,
-    "rooms": 0.248,
+    "rooms": 0.57,
     "scarcity": 0.0
    },
    "reasons": [
-    "similar to a house you starred: Vigerslevstræde 9, 2500 Valby",
-    "m² price 9 % below the area's level (58.081 vs. 63.760 kr./m², sales last 6 months)",
-    "4 rooms for 5,0 mio."
+    "4 rooms for 5,0 mio.",
+    "m² price 9 % below the area's level (58.081 vs. 63.760 kr./m², sales last 6 months)"
    ],
    "warnings": [],
-   "base_score": 23,
-   "taste": 85,
+   "base_score": 29,
+   "taste": 30,
    "pick_type": "new"
   },
   "https://www.boligsiden.dk/adresse/humlehaven-27-2500-valby": {
@@ -11635,28 +11544,29 @@
    "plot_m2": 793,
    "rooms": 5,
    "owner_cost_month": 4594,
-   "days_on_market": 40,
-   "days_total": 40,
+   "days_on_market": 41,
+   "days_total": 41,
    "postcode": "2500",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": 25,
+   "score": 33,
    "signals": {
     "m2": 0.133,
-    "plot": -0.119,
-    "rooms": -0.134,
+    "plot": 0.137,
+    "rooms": 0.09,
     "scarcity": 0.0
    },
    "reasons": [
-    "similar to a house you starred: Vigerslevstræde 9, 2500 Valby",
-    "m² price 13 % below the area's level (55.276 vs. 63.760 kr./m², sales last 6 months)"
+    "m² price 13 % below the area's level (55.276 vs. 63.760 kr./m², sales last 6 months)",
+    "large plot for the price: 793 m²",
+    "5 rooms for 9,0 mio."
    ],
    "warnings": [],
-   "base_score": 7,
-   "taste": 90,
+   "base_score": 26,
+   "taste": 77,
    "pick_type": "earlier"
   },
   "https://www.boligsiden.dk/adresse/groennehave-alle-26-2500-valby": {
@@ -11668,29 +11578,27 @@
    "plot_m2": 472,
    "rooms": 4,
    "owner_cost_month": 3842,
-   "days_on_market": 14,
-   "days_total": 14,
+   "days_on_market": 15,
+   "days_total": 15,
    "postcode": "2500",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": -7,
+   "score": -26,
    "signals": {
     "m2": -0.064,
-    "plot": -0.387,
-    "rooms": -0.19,
+    "plot": -0.209,
+    "rooms": 0.019,
     "scarcity": 0.0
    },
-   "reasons": [
-    "similar to a house you starred: Vigerslevstræde 9, 2500 Valby"
-   ],
+   "reasons": [],
    "warnings": [
     "small plot for the price: 472 m²"
    ],
-   "base_score": -32,
-   "taste": 84,
+   "base_score": -17,
+   "taste": 23,
    "pick_type": "new"
   },
   "https://www.boligsiden.dk/adresse/soendervangs-alle-3-0-tv-2500-valby": {
@@ -11702,31 +11610,28 @@
    "plot_m2": 820,
    "rooms": 3,
    "owner_cost_month": 4945,
-   "days_on_market": 3,
-   "days_total": 194,
+   "days_on_market": 4,
+   "days_total": 195,
    "postcode": "2500",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": 39,
+   "score": 12,
    "signals": {
     "m2": 0.216,
-    "plot": 0.261,
-    "rooms": -0.28,
+    "plot": 0.628,
+    "rooms": -0.095,
     "scarcity": 0.0
    },
    "reasons": [
-    "similar to a house you starred: Vigerslevstræde 9, 2500 Valby",
     "m² price 22 % below the area's level (50.000 vs. 63.760 kr./m², sales last 6 months)",
     "large plot for the price: 820 m²"
    ],
-   "warnings": [
-    "3 rooms for 6,5 mio."
-   ],
-   "base_score": 30,
-   "taste": 83,
+   "warnings": [],
+   "base_score": 43,
+   "taste": 10,
    "pick_type": "earlier"
   },
   "https://www.boligsiden.dk/adresse/tyboroen-alle-94-2720-vanloese": {
@@ -11748,7 +11653,7 @@
    "valuation": 7650000,
    "year_built": 1927,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Vanløse",
    "score": 47,
    "signals": {
@@ -11787,7 +11692,7 @@
    "valuation": 6133000,
    "year_built": 1935,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Brønshøj",
    "score": 30,
    "signals": {
@@ -11828,7 +11733,7 @@
    "valuation": 4169000,
    "year_built": 1950,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Brønshøj",
    "score": 19,
    "signals": {
@@ -11866,7 +11771,7 @@
    "valuation": 7362000,
    "year_built": 1859,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Brønshøj",
    "score": 35,
    "signals": {
@@ -11906,7 +11811,7 @@
    "lon": 12.470096,
    "year_built": 1967,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": -6,
    "signals": {
@@ -11943,7 +11848,7 @@
    "valuation": 3704000,
    "year_built": 1937,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": 11,
    "signals": {
@@ -11981,7 +11886,7 @@
    "valuation": 6095000,
    "year_built": 1942,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Søborg",
    "score": -10,
    "signals": {
@@ -12019,7 +11924,7 @@
    "valuation": 5179000,
    "year_built": 1927,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Vangede",
    "score": -11,
    "signals": {
@@ -12057,7 +11962,7 @@
    "valuation": 3034000,
    "year_built": 1950,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": -64,
    "signals": {
@@ -12095,7 +12000,7 @@
    "valuation": 4280000,
    "year_built": 1940,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Rødovre",
    "score": 24,
    "signals": {
@@ -12133,7 +12038,7 @@
    "valuation": 4102000,
    "year_built": 1975,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -29,
    "signals": {
@@ -12173,7 +12078,7 @@
    "valuation": 3231000,
    "year_built": 1939,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -11,
    "signals": {
@@ -12214,7 +12119,7 @@
    "valuation": 3896000,
    "year_built": 1958,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -22,
    "signals": {
@@ -12252,7 +12157,7 @@
    "valuation": 3425000,
    "year_built": 2021,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -75,
    "signals": {
@@ -12288,7 +12193,7 @@
    "valuation": 3462000,
    "year_built": 1970,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -18,
    "signals": {
@@ -12325,7 +12230,7 @@
    "valuation": 3395000,
    "year_built": 1925,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 18,
    "signals": {
@@ -12361,7 +12266,7 @@
    "lat": 55.618637,
    "lon": 12.488498,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -14,
    "signals": {
@@ -12396,7 +12301,7 @@
    "valuation": 3716000,
    "year_built": 1963,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -5,
    "signals": {
@@ -12435,7 +12340,7 @@
    "valuation": 4159000,
    "year_built": 1935,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -6,
    "signals": {
@@ -12473,7 +12378,7 @@
    "valuation": 4103000,
    "year_built": 1968,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -17,
    "signals": {
@@ -12512,7 +12417,7 @@
    "valuation": 5239000,
    "year_built": 1971,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 3,
    "signals": {
@@ -12550,7 +12455,7 @@
    "valuation": 3396000,
    "year_built": 1962,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -6,
    "signals": {
@@ -12587,7 +12492,7 @@
    "valuation": 4613000,
    "year_built": 1976,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -39,
    "signals": {
@@ -12623,7 +12528,7 @@
    "valuation": 3877000,
    "year_built": 1968,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": -6,
    "signals": {
@@ -12661,7 +12566,7 @@
    "valuation": 5309000,
    "year_built": 1964,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Hvidovre",
    "score": 0,
    "signals": {
