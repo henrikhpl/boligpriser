@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:21+00:00",
+ "updated": "2026-12-18T10:55+00:00",
  "price_max": 9000000,
  "benchmarks": {
   "Valby": {
@@ -15,9 +15,9 @@
    "months": 6
   },
   "Brønshøj": {
-   "sold_m2": 54293,
-   "expected_ask_m2": 54293,
-   "n": 12,
+   "sold_m2": 54730,
+   "expected_ask_m2": 55132,
+   "n": 11,
    "months": 6
   },
   "Emdrup": {
@@ -80,7 +80,6 @@
   ]
  },
  "picks": {
-  "2026-11-14": [],
   "2026-11-16": [
    "https://www.boligsiden.dk/adresse/groennehave-alle-26-2500-valby"
   ],
@@ -119,7 +118,8 @@
   "2026-12-13": [],
   "2026-12-14": [],
   "2026-12-16": [],
-  "2026-12-17": []
+  "2026-12-17": [],
+  "2026-12-18": []
  },
  "listings": {
   "https://www.boligsiden.dk/adresse/monrads-alle-17b-2500-valby": {
@@ -141,7 +141,7 @@
    "valuation": 5319000,
    "year_built": 1974,
    "detail_checked": true,
-   "active": true,
+   "active": false,
    "area": "Valby",
    "score": -56,
    "signals": {
@@ -172,11 +172,11 @@
    "plot_m2": 455,
    "rooms": 5,
    "owner_cost_month": 4606,
-   "days_on_market": 102,
-   "days_total": 102,
+   "days_on_market": 103,
+   "days_total": 103,
    "postcode": "2500",
    "first_seen": "2026-09-20",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "lat": 55.663048,
    "lon": 12.488153,
    "valuation": 4970000,
@@ -184,12 +184,12 @@
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": -36,
+   "score": -39,
    "signals": {
     "m2": -0.258,
-    "valuation": -0.101,
-    "plot": -0.265,
-    "rooms": 0.198,
+    "valuation": -0.097,
+    "plot": -0.308,
+    "rooms": 0.212,
     "scarcity": 0.0
    },
    "reasons": [
@@ -199,8 +199,8 @@
    "warnings": [
     "m² price 26 % above the area's level (77.736 vs. 61.803 kr./m², sales last 12 months)"
    ],
-   "base_score": -36,
-   "taste": 32,
+   "base_score": -37,
+   "taste": 27,
    "price_cut_pct": -2
   },
   "https://www.boligsiden.dk/adresse/aahaven-86-2500-valby": {
@@ -212,11 +212,11 @@
    "plot_m2": 719,
    "rooms": 4,
    "owner_cost_month": 4616,
-   "days_on_market": 104,
-   "days_total": 104,
+   "days_on_market": 105,
+   "days_total": 105,
    "postcode": "2500",
    "first_seen": "2026-09-20",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "lat": 55.649662,
    "lon": 12.491857,
    "valuation": 5353000,
@@ -224,12 +224,12 @@
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": 3,
+   "score": -1,
    "signals": {
     "m2": 0.085,
-    "valuation": -0.004,
-    "plot": 0.183,
-    "rooms": -0.024,
+    "valuation": 0.0,
+    "plot": 0.113,
+    "rooms": -0.012,
     "scarcity": 0.0
    },
    "reasons": [
@@ -238,8 +238,8 @@
     "price already reduced 4 %"
    ],
    "warnings": [],
-   "base_score": 14,
-   "taste": 36,
+   "base_score": 12,
+   "taste": 31,
    "price_cut_pct": -4
   },
   "https://www.boligsiden.dk/adresse/kongshaven-44-2500-valby": {
@@ -251,11 +251,11 @@
    "plot_m2": 725,
    "rooms": 4,
    "owner_cost_month": 4508,
-   "days_on_market": 129,
-   "days_total": 129,
+   "days_on_market": 130,
+   "days_total": 130,
    "postcode": "2500",
    "first_seen": "2026-09-20",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "lat": 55.65506,
    "lon": 12.494502,
    "valuation": 4746000,
@@ -263,12 +263,12 @@
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": -16,
+   "score": -19,
    "signals": {
     "m2": -0.097,
-    "valuation": -0.195,
-    "plot": 0.13,
-    "rooms": -0.075,
+    "valuation": -0.19,
+    "plot": 0.064,
+    "rooms": -0.064,
     "scarcity": 0.0
    },
    "reasons": [
@@ -276,10 +276,10 @@
     "price already reduced 4 %"
    ],
    "warnings": [
-    "asking price is 1.82× the public valuation (typical 1.52×)"
+    "m² price 10 % above the area's level (67.804 vs. 61.803 kr./m², sales last 12 months)"
    ],
-   "base_score": -16,
-   "taste": 43,
+   "base_score": -18,
+   "taste": 38,
    "price_cut_pct": -4
   },
   "https://www.boligsiden.dk/adresse/humlehaven-62-1--2500-valby": {
@@ -291,22 +291,22 @@
    "plot_m2": 720,
    "rooms": 3,
    "owner_cost_month": 2492,
-   "days_on_market": 168,
-   "days_total": 168,
+   "days_on_market": 169,
+   "days_total": 169,
    "postcode": "2500",
    "first_seen": "2026-09-20",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "lat": 55.64758,
    "lon": 12.4952965,
    "year_built": 1950,
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": -14,
+   "score": -18,
    "signals": {
     "m2": -0.123,
-    "plot": 0.943,
-    "rooms": 0.2,
+    "plot": 0.829,
+    "rooms": 0.215,
     "scarcity": 0.0
    },
    "reasons": [
@@ -318,7 +318,7 @@
     "m² price 12 % above the area's level (69.375 vs. 61.803 kr./m², sales last 12 months)"
    ],
    "base_score": 10,
-   "taste": 7,
+   "taste": 0,
    "price_cut_pct": -5
   },
   "https://www.boligsiden.dk/adresse/lindehaven-28-2500-valby": {
@@ -370,11 +370,11 @@
    "plot_m2": 725,
    "rooms": 5,
    "owner_cost_month": 4200,
-   "days_on_market": 281,
-   "days_total": 281,
+   "days_on_market": 282,
+   "days_total": 282,
    "postcode": "2500",
    "first_seen": "2026-09-20",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "lat": 55.653854,
    "lon": 12.489067,
    "valuation": 4735000,
@@ -382,22 +382,22 @@
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": 19,
+   "score": 15,
    "signals": {
     "m2": 0.156,
-    "valuation": -0.067,
-    "plot": 0.269,
-    "rooms": 0.298,
+    "valuation": -0.062,
+    "plot": 0.195,
+    "rooms": 0.314,
     "scarcity": 0.0
    },
    "reasons": [
     "m² price 16 % below the area's level (52.168 vs. 61.803 kr./m², sales last 12 months)",
-    "large plot for the price: 725 m²",
-    "5 rooms for 7,7 mio."
+    "5 rooms for 7,7 mio.",
+    "large plot for the price: 725 m²"
    ],
    "warnings": [],
-   "base_score": 30,
-   "taste": 43,
+   "base_score": 28,
+   "taste": 38,
    "pick_type": "earlier",
    "price_cut_pct": -7
   },
@@ -7857,11 +7857,11 @@
    "plot_m2": 593,
    "rooms": 4,
    "owner_cost_month": 4739,
-   "days_on_market": 66,
-   "days_total": 66,
+   "days_on_market": 67,
+   "days_total": 67,
    "postcode": "2500",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "lat": 55.658173,
    "lon": 12.482105,
    "valuation": 5727000,
@@ -7869,12 +7869,12 @@
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": 10,
+   "score": 8,
    "signals": {
     "m2": -0.104,
-    "valuation": 0.004,
-    "plot": -0.081,
-    "rooms": -0.081,
+    "valuation": 0.008,
+    "plot": -0.135,
+    "rooms": -0.069,
     "scarcity": 0.0
    },
    "reasons": [
@@ -7883,8 +7883,8 @@
    "warnings": [
     "m² price 10 % above the area's level (68.223 vs. 61.803 kr./m², sales last 12 months)"
    ],
-   "base_score": -15,
-   "taste": 93,
+   "base_score": -17,
+   "taste": 92,
    "pick_type": "new"
   },
   "https://www.boligsiden.dk/adresse/krogebjerg-1-2720-vanloese": {
@@ -8588,35 +8588,34 @@
    "plot_m2": 630,
    "rooms": 4,
    "owner_cost_month": 3772,
-   "days_on_market": 226,
-   "days_total": 226,
+   "days_on_market": 227,
+   "days_total": 227,
    "postcode": "2500",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "lat": 55.659985,
    "lon": 12.487026,
    "valuation": 9818000,
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": -18,
+   "score": -22,
    "signals": {
     "m2": -0.391,
-    "valuation": 0.466,
-    "plot": 0.062,
-    "rooms": 0.0,
+    "valuation": 0.468,
+    "plot": 0.0,
+    "rooms": 0.012,
     "scarcity": 0.0
    },
    "reasons": [
-    "asking price is 0.81× the public valuation (typical 1.52×)",
-    "large plot for the price: 630 m²",
+    "asking price is 0.81× the public valuation (typical 1.53×)",
     "price already reduced 9 %"
    ],
    "warnings": [
     "m² price 39 % above the area's level (85.968 vs. 61.803 kr./m², sales last 12 months)"
    ],
-   "base_score": -17,
-   "taste": 39,
+   "base_score": -19,
+   "taste": 35,
    "pick_type": "earlier",
    "price_cut_pct": -9
   },
@@ -8860,11 +8859,11 @@
    "plot_m2": 452,
    "rooms": 4,
    "owner_cost_month": 5037,
-   "days_on_market": 55,
-   "days_total": 55,
+   "days_on_market": 56,
+   "days_total": 56,
    "postcode": "2500",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "lat": 55.661217,
    "lon": 12.491179,
    "valuation": 5930000,
@@ -8872,23 +8871,23 @@
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": -31,
+   "score": -35,
    "signals": {
     "m2": -0.108,
-    "valuation": 0.06,
-    "plot": -0.283,
-    "rooms": -0.059,
+    "valuation": 0.064,
+    "plot": -0.325,
+    "rooms": -0.048,
     "scarcity": 0.0
    },
    "reasons": [
-    "asking price is 1.43× the public valuation (typical 1.52×)",
+    "asking price is 1.43× the public valuation (typical 1.53×)",
     "price already reduced 6 %"
    ],
    "warnings": [
-    "m² price 11 % above the area's level (68.493 vs. 61.803 kr./m², sales last 12 months)"
+    "small plot for the price: 452 m²"
    ],
-   "base_score": -20,
-   "taste": 18,
+   "base_score": -21,
+   "taste": 12,
    "pick_type": "new",
    "price_cut_pct": -6
   },
@@ -9134,11 +9133,11 @@
    "plot_m2": 315,
    "rooms": 4,
    "owner_cost_month": 5035,
-   "days_on_market": 52,
-   "days_total": 52,
+   "days_on_market": 53,
+   "days_total": 53,
    "postcode": "2500",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "lat": 55.65314,
    "lon": 12.52064,
    "valuation": 5807000,
@@ -9149,9 +9148,9 @@
    "score": -30,
    "signals": {
     "m2": -0.385,
-    "valuation": -0.005,
-    "plot": -0.523,
-    "rooms": -0.101,
+    "valuation": -0.001,
+    "plot": -0.551,
+    "rooms": -0.09,
     "scarcity": 0.0
    },
    "reasons": [],
@@ -9159,7 +9158,7 @@
     "m² price 39 % above the area's level (85.611 vs. 61.803 kr./m², sales last 12 months)"
    ],
    "base_score": -56,
-   "taste": 75,
+   "taste": 73,
    "pick_type": "new"
   },
   "https://www.boligsiden.dk/adresse/flinterupvej-18-2720-vanloese": {
@@ -9754,11 +9753,11 @@
    "plot_m2": 591,
    "rooms": 4,
    "owner_cost_month": 4816,
-   "days_on_market": 45,
-   "days_total": 45,
+   "days_on_market": 46,
+   "days_total": 46,
    "postcode": "2500",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "lat": 55.66207,
    "lon": 12.487695,
    "valuation": 6255000,
@@ -9769,19 +9768,19 @@
    "score": 14,
    "signals": {
     "m2": -0.155,
-    "valuation": 0.109,
-    "plot": -0.062,
-    "rooms": -0.059,
+    "valuation": 0.113,
+    "plot": -0.117,
+    "rooms": -0.047,
     "scarcity": 0.0
    },
    "reasons": [
     "similar to a house you starred: Vigerslevstræde 9, 2500 Valby",
-    "asking price is 1.36× the public valuation (typical 1.52×)"
+    "asking price is 1.36× the public valuation (typical 1.53×)"
    ],
    "warnings": [
     "m² price 16 % above the area's level (71.387 vs. 61.803 kr./m², sales last 12 months)"
    ],
-   "base_score": -14,
+   "base_score": -15,
    "taste": 100,
    "pick_type": "new"
   },
@@ -10443,18 +10442,18 @@
    "living_m2": 86,
    "rooms": 4,
    "owner_cost_month": 3285,
-   "days_on_market": 35,
-   "days_total": 35,
+   "days_on_market": 36,
+   "days_total": 36,
    "postcode": "2500",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": 33,
+   "score": 32,
    "signals": {
     "m2": 0.06,
-    "rooms": 0.601,
+    "rooms": 0.62,
     "scarcity": 0.0
    },
    "reasons": [
@@ -10463,7 +10462,7 @@
    ],
    "warnings": [],
    "base_score": 25,
-   "taste": 79,
+   "taste": 77,
    "pick_type": "new"
   },
   "https://www.boligsiden.dk/adresse/humlehaven-27-2500-valby": {
@@ -10475,19 +10474,19 @@
    "plot_m2": 793,
    "rooms": 5,
    "owner_cost_month": 4594,
-   "days_on_market": 57,
-   "days_total": 57,
+   "days_on_market": 58,
+   "days_total": 58,
    "postcode": "2500",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": 15,
+   "score": 11,
    "signals": {
     "m2": 0.106,
-    "plot": 0.188,
-    "rooms": 0.111,
+    "plot": 0.118,
+    "rooms": 0.124,
     "scarcity": 0.0
    },
    "reasons": [
@@ -10496,8 +10495,8 @@
     "5 rooms for 9,0 mio."
    ],
    "warnings": [],
-   "base_score": 25,
-   "taste": 43,
+   "base_score": 23,
+   "taste": 38,
    "pick_type": "earlier",
    "price_cut_pct": -4
   },
@@ -10510,27 +10509,29 @@
    "plot_m2": 472,
    "rooms": 4,
    "owner_cost_month": 3844,
-   "days_on_market": 31,
-   "days_total": 31,
+   "days_on_market": 32,
+   "days_total": 32,
    "postcode": "2500",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": 0,
+   "score": -2,
    "signals": {
     "m2": -0.097,
-    "plot": -0.173,
-    "rooms": 0.039,
+    "plot": -0.222,
+    "rooms": 0.051,
     "scarcity": 0.0
    },
-   "reasons": [],
+   "reasons": [
+    "4 rooms for 7,7 mio."
+   ],
    "warnings": [
     "m² price 10 % above the area's level (67.824 vs. 61.803 kr./m², sales last 12 months)"
    ],
-   "base_score": -19,
-   "taste": 79,
+   "base_score": -21,
+   "taste": 77,
    "pick_type": "new"
   },
   "https://www.boligsiden.dk/adresse/soendervangs-alle-3-0-tv-2500-valby": {
@@ -10542,19 +10543,19 @@
    "plot_m2": 820,
    "rooms": 3,
    "owner_cost_month": 4945,
-   "days_on_market": 20,
-   "days_total": 211,
+   "days_on_market": 21,
+   "days_total": 212,
    "postcode": "2500",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "detail_checked": true,
    "active": true,
    "area": "Valby",
    "score": 37,
    "signals": {
     "m2": 0.191,
-    "plot": 0.701,
-    "rooms": -0.077,
+    "plot": 0.601,
+    "rooms": -0.066,
     "scarcity": 0.0
    },
    "reasons": [
@@ -10562,8 +10563,8 @@
     "large plot for the price: 820 m²"
    ],
    "warnings": [],
-   "base_score": 40,
-   "taste": 64,
+   "base_score": 41,
+   "taste": 62,
    "pick_type": "earlier"
   },
   "https://www.boligsiden.dk/adresse/tyboroen-alle-94-2720-vanloese": {
