@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T11:54+00:00",
+ "updated": "2026-12-24T11:51+00:00",
  "price_max": 9000000,
  "benchmarks": {
   "Valby": {
-   "sold_m2": 60134,
-   "expected_ask_m2": 61803,
-   "n": 23,
+   "sold_m2": 60194,
+   "expected_ask_m2": 61915,
+   "n": 22,
    "months": 12
   },
   "Vanløse": {
@@ -74,13 +74,12 @@
    "more rooms"
   ],
   "dislikes": [
-   "in Hvidovre",
    "in Rødovre",
+   "in Hvidovre",
    "newer house"
   ]
  },
  "picks": {
-  "2026-11-21": [],
   "2026-11-22": [],
   "2026-11-23": [],
   "2026-11-24": [],
@@ -117,7 +116,8 @@
   "2026-12-20": [],
   "2026-12-21": [],
   "2026-12-22": [],
-  "2026-12-23": []
+  "2026-12-23": [],
+  "2026-12-24": []
  },
  "listings": {
   "https://www.boligsiden.dk/adresse/monrads-alle-17b-2500-valby": {
@@ -170,11 +170,11 @@
    "plot_m2": 455,
    "rooms": 5,
    "owner_cost_month": 4606,
-   "days_on_market": 108,
-   "days_total": 108,
+   "days_on_market": 109,
+   "days_total": 109,
    "postcode": "2500",
    "first_seen": "2026-09-20",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "lat": 55.663048,
    "lon": 12.488153,
    "valuation": 4970000,
@@ -184,7 +184,7 @@
    "area": "Valby",
    "score": -41,
    "signals": {
-    "m2": -0.258,
+    "m2": -0.256,
     "valuation": -0.096,
     "plot": -0.33,
     "rooms": 0.198,
@@ -195,7 +195,7 @@
     "price already reduced 2 %"
    ],
    "warnings": [
-    "m² price 26 % above the area's level (77.736 vs. 61.803 kr./m², sales last 12 months)"
+    "m² price 26 % above the area's level (77.736 vs. 61.915 kr./m², sales last 12 months)"
    ],
    "base_score": -38,
    "taste": 25,
@@ -210,11 +210,11 @@
    "plot_m2": 719,
    "rooms": 4,
    "owner_cost_month": 4616,
-   "days_on_market": 110,
-   "days_total": 110,
+   "days_on_market": 111,
+   "days_total": 111,
    "postcode": "2500",
    "first_seen": "2026-09-20",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "lat": 55.649662,
    "lon": 12.491857,
    "valuation": 5353000,
@@ -224,14 +224,14 @@
    "area": "Valby",
    "score": 0,
    "signals": {
-    "m2": 0.085,
+    "m2": 0.086,
     "valuation": 0.0,
     "plot": 0.079,
     "rooms": -0.024,
     "scarcity": 0.0
    },
    "reasons": [
-    "m² price 8 % below the area's level (56.576 vs. 61.803 kr./m², sales last 12 months)",
+    "m² price 9 % below the area's level (56.576 vs. 61.915 kr./m², sales last 12 months)",
     "large plot for the price: 719 m²",
     "price already reduced 4 %"
    ],
@@ -249,11 +249,11 @@
    "plot_m2": 725,
    "rooms": 4,
    "owner_cost_month": 4508,
-   "days_on_market": 135,
-   "days_total": 135,
+   "days_on_market": 136,
+   "days_total": 136,
    "postcode": "2500",
    "first_seen": "2026-09-20",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "lat": 55.65506,
    "lon": 12.494502,
    "valuation": 4746000,
@@ -263,7 +263,7 @@
    "area": "Valby",
    "score": -19,
    "signals": {
-    "m2": -0.097,
+    "m2": -0.095,
     "valuation": -0.189,
     "plot": 0.031,
     "rooms": -0.075,
@@ -274,7 +274,7 @@
     "large plot for the price: 725 m²"
    ],
    "warnings": [
-    "m² price 10 % above the area's level (67.804 vs. 61.803 kr./m², sales last 12 months)"
+    "m² price 10 % above the area's level (67.804 vs. 61.915 kr./m², sales last 12 months)"
    ],
    "base_score": -20,
    "taste": 42,
@@ -289,11 +289,11 @@
    "plot_m2": 720,
    "rooms": 3,
    "owner_cost_month": 2492,
-   "days_on_market": 174,
-   "days_total": 174,
+   "days_on_market": 175,
+   "days_total": 175,
    "postcode": "2500",
    "first_seen": "2026-09-20",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "lat": 55.64758,
    "lon": 12.4952965,
    "year_built": 1950,
@@ -302,7 +302,7 @@
    "area": "Valby",
    "score": -15,
    "signals": {
-    "m2": -0.123,
+    "m2": -0.12,
     "plot": 0.772,
     "rooms": 0.2,
     "scarcity": 0.0
@@ -313,7 +313,7 @@
     "price already reduced 5 %"
    ],
    "warnings": [
-    "m² price 12 % above the area's level (69.375 vs. 61.803 kr./m², sales last 12 months)"
+    "m² price 12 % above the area's level (69.375 vs. 61.915 kr./m², sales last 12 months)"
    ],
    "base_score": 10,
    "taste": 4,
@@ -368,11 +368,11 @@
    "plot_m2": 725,
    "rooms": 5,
    "owner_cost_month": 4200,
-   "days_on_market": 287,
-   "days_total": 287,
+   "days_on_market": 288,
+   "days_total": 288,
    "postcode": "2500",
    "first_seen": "2026-09-20",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "lat": 55.653854,
    "lon": 12.489067,
    "valuation": 4735000,
@@ -382,14 +382,14 @@
    "area": "Valby",
    "score": 17,
    "signals": {
-    "m2": 0.156,
+    "m2": 0.157,
     "valuation": -0.062,
     "plot": 0.158,
     "rooms": 0.298,
     "scarcity": 0.0
    },
    "reasons": [
-    "m² price 16 % below the area's level (52.168 vs. 61.803 kr./m², sales last 12 months)",
+    "m² price 16 % below the area's level (52.168 vs. 61.915 kr./m², sales last 12 months)",
     "5 rooms for 7,7 mio.",
     "large plot for the price: 725 m²"
    ],
@@ -5016,44 +5016,6 @@
    "base_score": 51,
    "taste": 34
   },
-  "https://www.boligsiden.dk/adresse/poppel-alle-3a-2650-hvidovre": {
-   "url": "https://www.boligsiden.dk/adresse/poppel-alle-3a-2650-hvidovre",
-   "address": "Poppel Alle 3A, 2650 Hvidovre",
-   "price": 6845000,
-   "m2_price": 61171,
-   "living_m2": 82,
-   "plot_m2": 600,
-   "rooms": 6,
-   "owner_cost_month": 3675,
-   "days_on_market": 105,
-   "days_total": 105,
-   "postcode": "2650",
-   "first_seen": "2026-09-20",
-   "last_seen": "2026-10-24",
-   "lat": 55.64933,
-   "lon": 12.4811945,
-   "valuation": 3174000,
-   "year_built": 1933,
-   "detail_checked": true,
-   "active": false,
-   "area": "Hvidovre",
-   "score": -43,
-   "signals": {
-    "m2": -0.197,
-    "valuation": -0.519,
-    "plot": -0.099,
-    "rooms": 0.381,
-    "scarcity": -4.667
-   },
-   "reasons": [
-    "6 rooms for 6,8 mio."
-   ],
-   "warnings": [
-    "asking price is 2.16× the public valuation (typical 1.42×)"
-   ],
-   "base_score": -49,
-   "taste": 37
-  },
   "https://www.boligsiden.dk/adresse/guldbaervaenget-1-2650-hvidovre": {
    "url": "https://www.boligsiden.dk/adresse/guldbaervaenget-1-2650-hvidovre",
    "address": "Guldbærvænget 1, 2650 Hvidovre",
@@ -7190,45 +7152,6 @@
    "taste": 37,
    "pick_type": "earlier"
   },
-  "https://www.boligsiden.dk/adresse/dansvej-28-2650-hvidovre": {
-   "url": "https://www.boligsiden.dk/adresse/dansvej-28-2650-hvidovre",
-   "address": "Dansvej 28, 2650 Hvidovre",
-   "price": 6995000,
-   "m2_price": 43705,
-   "living_m2": 135,
-   "plot_m2": 600,
-   "rooms": 5,
-   "owner_cost_month": 4411,
-   "days_on_market": 17,
-   "days_total": 17,
-   "postcode": "2650",
-   "first_seen": "2026-10-08",
-   "last_seen": "2026-10-24",
-   "lat": 55.63108,
-   "lon": 12.485874,
-   "valuation": 5113000,
-   "year_built": 1953,
-   "detail_checked": true,
-   "active": false,
-   "area": "Hvidovre",
-   "score": 2,
-   "signals": {
-    "m2": 0.144,
-    "valuation": 0.036,
-    "plot": -0.118,
-    "rooms": 0.126,
-    "scarcity": -4.667
-   },
-   "reasons": [
-    "m² price 14 % below the area's level (43.705 vs. 51.087 kr./m², sales last 3 months)",
-    "5 rooms for 7,0 mio.",
-    "asking price is 1.37× the public valuation (typical 1.42×)"
-   ],
-   "warnings": [],
-   "base_score": 0,
-   "taste": 53,
-   "pick_type": "new"
-  },
   "https://www.boligsiden.dk/adresse/nordlundsvej-52-2650-hvidovre": {
    "url": "https://www.boligsiden.dk/adresse/nordlundsvej-52-2650-hvidovre",
    "address": "Nordlundsvej 52, 2650 Hvidovre",
@@ -8240,11 +8163,11 @@
    "plot_m2": 630,
    "rooms": 4,
    "owner_cost_month": 3772,
-   "days_on_market": 232,
-   "days_total": 232,
+   "days_on_market": 233,
+   "days_total": 233,
    "postcode": "2500",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "lat": 55.659985,
    "lon": 12.487026,
    "valuation": 9818000,
@@ -8253,7 +8176,7 @@
    "area": "Valby",
    "score": -21,
    "signals": {
-    "m2": -0.391,
+    "m2": -0.388,
     "valuation": 0.468,
     "plot": -0.031,
     "rooms": 0.0,
@@ -8264,7 +8187,7 @@
     "price already reduced 9 %"
    ],
    "warnings": [
-    "m² price 39 % above the area's level (85.968 vs. 61.803 kr./m², sales last 12 months)"
+    "m² price 39 % above the area's level (85.968 vs. 61.915 kr./m², sales last 12 months)"
    ],
    "base_score": -20,
    "taste": 38,
@@ -8511,11 +8434,11 @@
    "plot_m2": 452,
    "rooms": 4,
    "owner_cost_month": 5037,
-   "days_on_market": 61,
-   "days_total": 61,
+   "days_on_market": 62,
+   "days_total": 62,
    "postcode": "2500",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "lat": 55.661217,
    "lon": 12.491179,
    "valuation": 5930000,
@@ -8525,7 +8448,7 @@
    "area": "Valby",
    "score": -37,
    "signals": {
-    "m2": -0.108,
+    "m2": -0.106,
     "valuation": 0.064,
     "plot": -0.346,
     "rooms": -0.059,
@@ -8785,11 +8708,11 @@
    "plot_m2": 315,
    "rooms": 4,
    "owner_cost_month": 5035,
-   "days_on_market": 58,
-   "days_total": 58,
+   "days_on_market": 59,
+   "days_total": 59,
    "postcode": "2500",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "lat": 55.65314,
    "lon": 12.52064,
    "valuation": 5807000,
@@ -8799,7 +8722,7 @@
    "area": "Valby",
    "score": -27,
    "signals": {
-    "m2": -0.385,
+    "m2": -0.383,
     "valuation": -0.0,
     "plot": -0.565,
     "rooms": -0.101,
@@ -8807,7 +8730,7 @@
    },
    "reasons": [],
    "warnings": [
-    "m² price 39 % above the area's level (85.611 vs. 61.803 kr./m², sales last 12 months)"
+    "m² price 38 % above the area's level (85.611 vs. 61.915 kr./m², sales last 12 months)"
    ],
    "base_score": -56,
    "taste": 79,
@@ -9405,11 +9328,11 @@
    "plot_m2": 591,
    "rooms": 4,
    "owner_cost_month": 4816,
-   "days_on_market": 51,
-   "days_total": 51,
+   "days_on_market": 52,
+   "days_total": 52,
    "postcode": "2500",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "lat": 55.66207,
    "lon": 12.487695,
    "valuation": 6255000,
@@ -9419,7 +9342,7 @@
    "area": "Valby",
    "score": 12,
    "signals": {
-    "m2": -0.155,
+    "m2": -0.153,
     "valuation": 0.113,
     "plot": -0.145,
     "rooms": -0.059,
@@ -9430,7 +9353,7 @@
     "asking price is 1.36× the public valuation (typical 1.53×)"
    ],
    "warnings": [
-    "m² price 16 % above the area's level (71.387 vs. 61.803 kr./m², sales last 12 months)"
+    "m² price 15 % above the area's level (71.387 vs. 61.915 kr./m², sales last 12 months)"
    ],
    "base_score": -17,
    "taste": 100,
@@ -10094,24 +10017,24 @@
    "living_m2": 86,
    "rooms": 4,
    "owner_cost_month": 3285,
-   "days_on_market": 41,
-   "days_total": 41,
+   "days_on_market": 42,
+   "days_total": 42,
    "postcode": "2500",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "detail_checked": true,
    "active": true,
    "area": "Valby",
    "score": 35,
    "signals": {
-    "m2": 0.06,
+    "m2": 0.062,
     "rooms": 0.601,
     "scarcity": 0.0
    },
    "reasons": [
     "similar to a house you starred: Vigerslevstræde 9, 2500 Valby",
     "4 rooms for 5,0 mio.",
-    "m² price 6 % below the area's level (58.081 vs. 61.803 kr./m², sales last 12 months)"
+    "m² price 6 % below the area's level (58.081 vs. 61.915 kr./m², sales last 12 months)"
    ],
    "warnings": [],
    "base_score": 25,
@@ -10127,23 +10050,23 @@
    "plot_m2": 793,
    "rooms": 5,
    "owner_cost_month": 5354,
-   "days_on_market": 63,
-   "days_total": 63,
+   "days_on_market": 64,
+   "days_total": 64,
    "postcode": "2500",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "detail_checked": true,
    "active": true,
    "area": "Valby",
    "score": 15,
    "signals": {
-    "m2": 0.128,
+    "m2": 0.129,
     "plot": 0.111,
     "rooms": 0.139,
     "scarcity": 0.0
    },
    "reasons": [
-    "m² price 13 % below the area's level (53.900 vs. 61.803 kr./m², sales last 12 months)",
+    "m² price 13 % below the area's level (53.900 vs. 61.915 kr./m², sales last 12 months)",
     "large plot for the price: 793 m²",
     "5 rooms for 8,8 mio."
    ],
@@ -10162,17 +10085,17 @@
    "plot_m2": 472,
    "rooms": 4,
    "owner_cost_month": 3844,
-   "days_on_market": 37,
-   "days_total": 37,
+   "days_on_market": 38,
+   "days_total": 38,
    "postcode": "2500",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "detail_checked": true,
    "active": true,
    "area": "Valby",
-   "score": -1,
+   "score": 0,
    "signals": {
-    "m2": -0.097,
+    "m2": -0.095,
     "plot": -0.246,
     "rooms": 0.039,
     "scarcity": 0.0
@@ -10181,9 +10104,9 @@
     "similar to a house you starred: Vigerslevstræde 9, 2500 Valby"
    ],
    "warnings": [
-    "m² price 10 % above the area's level (67.824 vs. 61.803 kr./m², sales last 12 months)"
+    "m² price 10 % above the area's level (67.824 vs. 61.915 kr./m², sales last 12 months)"
    ],
-   "base_score": -23,
+   "base_score": -22,
    "taste": 83,
    "pick_type": "new"
   },
@@ -10196,23 +10119,23 @@
    "plot_m2": 820,
    "rooms": 3,
    "owner_cost_month": 4945,
-   "days_on_market": 26,
-   "days_total": 217,
+   "days_on_market": 27,
+   "days_total": 218,
    "postcode": "2500",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "detail_checked": true,
    "active": true,
    "area": "Valby",
    "score": 38,
    "signals": {
-    "m2": 0.191,
+    "m2": 0.192,
     "plot": 0.551,
     "rooms": -0.077,
     "scarcity": 0.0
    },
    "reasons": [
-    "m² price 19 % below the area's level (50.000 vs. 61.803 kr./m², sales last 12 months)",
+    "m² price 19 % below the area's level (50.000 vs. 61.915 kr./m², sales last 12 months)",
     "large plot for the price: 820 m²"
    ],
    "warnings": [],
